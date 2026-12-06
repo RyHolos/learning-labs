@@ -13,6 +13,16 @@ Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste
 * **Alertes LetsDefend (en cours)**
 ---
 ## 2. Index des labs réalisés
+### Cybersécurité 
+#### LetsDefend
+| Lab | Titre | Date |
+| ----| ----- | ---- |
+| **[Lab05](./02-security-labs/01-LetsDefend/05-RDP-Brute-Force-Detected-SOC176/)**                 | RDP Brute force detected (SOC176) | 06/12/26 |
+| **[Lab04](./02-security-labs/01-LetsDefend/04-Malicious-Macro-has-been-executed-SOC205/)**                 | Malicious Macro has been executed (SOC205) | 04/12/26 |
+| **[Lab03](./02-security-labs/01-LetsDefend/03-VPN-Connection-Detected-from-Unauthorized-Country-SOC257/)**          | VPN connection detected from unauthorized country SOC257 | 02/12/26  |
+| **[Lab02](./02-security-labs/01-LetsDefend/02-Ransomware-Detected-SOC145/)**          | Ransomware Detected (SOC145) | 01/12/26  |
+| **[Lab01](./02-security-labs/01-LetsDefend/01-Exploitation-Detected-SOC335/)**          | Exploitation Detected (SOC335) | 30/11/26  |
+
 ### Réseaux 
 | Lab | Titre | Date |
 | ----| ----- | ---- |
@@ -23,16 +33,6 @@ Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste
 | **[Lab03](./01-network-labs/03-packet-analysis-NAT-local-distant/)** | Inspection et analyse de paquets dans un réseau local et distant | 24/11/26 |
 | **[Lab02](./01-network-labs/02-DHCP-staticIP-config-packet-inspection/)** | Configuration DHCP et IPv4 statique ainsi qu'inspection de paquets | 23/11/26 |
 | **[Lab01](./01-network-labs/01-basic-router-ip-config/)** | Configuration fondamentale de routeur et familiarisation avec le logiciel Cisco Packet Tracer | 22/11/26 |
-
-### Cybersécurité 
-#### LetsDefend
-| Lab | Titre | Date |
-| ----| ----- | ---- |
-| **[Lab05](./02-security-labs/01-LetsDefend/05-RDP-Brute-Force-Detected-SOC176/)**                 | RDP Brute force detected (SOC176) | 06/12/26 |
-| **[Lab04](./02-security-labs/01-LetsDefend/04-Malicious-Macro-has-been-executed-SOC205/)**                 | Malicious Macro has been executed (SOC205) | 04/12/26 |
-| **[Lab03](./02-security-labs/01-LetsDefend/03-VPN-Connection-Detected-from-Unauthorized-Country-SOC257/)**          | VPN connection detected from unauthorized country SOC257 | 02/12/26  |
-| **[Lab02](./02-security-labs/01-LetsDefend/02-Ransomware-Detected-SOC145/)**          | Ransomware Detected (SOC145) | 01/12/26  |
-| **[Lab01](./02-security-labs/01-LetsDefend/01-Exploitation-Detected-SOC335/)**          | Exploitation Detected (SOC335) | 30/11/26  |
 
 ---
 ## 3. Outils et Environnements utilisés
