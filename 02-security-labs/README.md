@@ -1,5 +1,6 @@
 | Lab | Titre | Date |
 | ----| ----- | ---- |
+| **[Lab06](./01-LetsDefend/06-Windows-OLE-Zero-Click-RCE-Exploitation-Detected-SOC336/)**                 | Windows OLE Zero-Click RCE Exploitation Detected (SOC336)| 08/12/26 |
 | **[Lab05](./01-LetsDefend/05-RDP-Brute-Force-Detected-SOC176/)**                 | RDP Brute force detected (SOC176) | 06/12/26 |
 | **[Lab04](./01-LetsDefend/04-Malicious-Macro-has-been-executed-SOC205/)**                 | Malicious Macro has been executed (SOC205) | 04/12/26 |
 | **[Lab03](./01-LetsDefend/03-VPN-Connection-Detected-from-Unauthorized-Country-SOC257/)**          | VPN connection detected from unauthorized country (SOC257) | 02/12/26  |
