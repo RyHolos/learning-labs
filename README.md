@@ -2,15 +2,8 @@
 
 ## 1. Objectif de ce dépôt
 Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste SOC Niveau 1, et pour maintenir une pratique régulière visible, vous trouverez ici mes dépôts de travaux pratiques détaillant mes laboratoires en réseau et en cybersécurité, à partir des formations suivantes :
-* **Cisco Junior Cybersecurity Analyst** (en cours):
-    * Networking Basics (*certificat obtenu le 25/11/26*)
-    * Networking devices and Initial Configuration (*certificat obtenu le 28/11/26*)
-    * Introduction to Cybersecurity (*certificat obtenu le 29/11/26*)
-    * Endpoint Security* (*certificat obtenu le 05/12/26*)
-    * Network Defense (*certificat obtenu le 07/12/26*)
-    * **Cyber Threat Management** (actuellement ici)
-
-* **Alertes LetsDefend (en cours)**
+* **Parcours Cisco Junior Cybersecurity Analyst** (*25/11/26 - 08/12/26, terminé*)
+* **Alertes LetsDefend** (*depuis le 30/11/26*)
 ---
 ## 2. Index des labs réalisés
 ### Cybersécurité 
