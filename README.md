@@ -10,6 +10,7 @@ Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste
 #### LetsDefend
 | Lab | Titre | Date |
 | ----| ----- | ---- |
+| **[Lab07](./02-security-labs/01-LetsDefend/07-Passwd-Found-in-Requested-URL-Possible-LFI-Attack-SOC170/)**                 | Passwd Found in Requested URL, Possible LFI Attack (SOC170)| 10/12/26 |
 | **[Lab06](./02-security-labs/01-LetsDefend/06-Windows-OLE-Zero-Click-RCE-Exploitation-Detected-SOC336/)**                 | Windows OLE Zero-Click RCE Exploitation Detected (SOC336)| 08/12/26 |
 | **[Lab05](./02-security-labs/01-LetsDefend/05-RDP-Brute-Force-Detected-SOC176/)**                 | RDP Brute force detected (SOC176) | 06/12/26 |
 | **[Lab04](./02-security-labs/01-LetsDefend/04-Malicious-Macro-has-been-executed-SOC205/)**                 | Malicious Macro has been executed (SOC205) | 04/12/26 |
