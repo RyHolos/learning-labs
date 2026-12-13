@@ -20,7 +20,7 @@
 
 ## 3. Analyse envoyée sur LetsDefend (EN)
 
-![alt text](image/firewall-log-blocked.png)
+![alt text](images/firewall-log-blocked.png)
 ![alt text](images/virustotal-ip-source.png)
 
 * An external IP address (`106.55.45.162`, hosted by Tencent Cloud in China) attempted a Local File Inclusion (`LFI`) attack against `WebServer1006` (`172.16.17.13`) using the payload `/?file=../../../../etc/passwd`. Although the firewall allowed the request, log analysis shows the server responded with an `HTTP 500` error (`0 bytes`), confirming the attack failed and no sensitive data was exposed. No `Tier 2` escalation or host containment is required.
