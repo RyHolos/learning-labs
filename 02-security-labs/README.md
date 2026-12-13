@@ -1,5 +1,6 @@
 | Lab | Titre | Date |
 | ----| ----- | ---- |
+| **[Lab08](./01-LetsDefend/08-Whoami-Command-Detected-in-Request-Body-SOC168/)**                 | Whoami Command Detected in Request Body (SOC168) | 13/12/26 |
 | **[Lab07](./01-LetsDefend/07-Passwd-Found-in-Requested-URL-Possible-LFI-Attack-SOC170/)**                 | Passwd Found in Requested URL - Possible LFI Attack (SOC170)| 10/12/26 |
 | **[Lab06](./01-LetsDefend/06-Windows-OLE-Zero-Click-RCE-Exploitation-Detected-SOC336/)**                 | Windows OLE Zero-Click RCE Exploitation Detected (SOC336)| 08/12/26 |
 | **[Lab05](./01-LetsDefend/05-RDP-Brute-Force-Detected-SOC176/)**                 | RDP Brute force detected (SOC176) | 06/12/26 |
