@@ -10,6 +10,7 @@ Afin d'illustrer ma démarche d'apprentissage concret vers le métier d'Analyste
 #### LetsDefend
 | Lab | Titre | Date |
 | ----| ----- | ---- |
+| **[Lab09](./02-security-labs/01-LetsDefend/09-SharePoint-ToolShell-Auth-Bypass-and-RCE-SOC342/)**                 | SharePoint ToolShell Auth Bypass and RCE (SOC342) | 15/12/26 |
 | **[Lab08](./02-security-labs/01-LetsDefend/08-Whoami-Command-Detected-in-Request-Body-SOC168/)**                 | Whoami Command Detected in Request Body (SOC168) | 13/12/26 |
 | **[Lab07](./02-security-labs/01-LetsDefend/07-Passwd-Found-in-Requested-URL-Possible-LFI-Attack-SOC170/)**                 | Passwd Found in Requested URL, Possible LFI Attack (SOC170)| 10/12/26 |
 | **[Lab06](./02-security-labs/01-LetsDefend/06-Windows-OLE-Zero-Click-RCE-Exploitation-Detected-SOC336/)**                 | Windows OLE Zero-Click RCE Exploitation Detected (SOC336)| 08/12/26 |
