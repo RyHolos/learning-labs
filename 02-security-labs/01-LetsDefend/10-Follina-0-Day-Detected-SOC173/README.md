@@ -22,11 +22,11 @@
   <tr>
     <td width="0%">
 
-![alt text](phishing_Jonas.png)
-![alt text](virustotal_mailsender.png)
-![alt text](virustotal_hash.png)
-![alt text](JonasPRD_logs.png)
-![alt text](JonasPRD_terminal.png)
+![alt text](images/phishing_Jonas.png)
+![alt text](images/virustotal_mailsender.png)
+![alt text](images/virustotal_hash.png)
+![alt text](images/JonasPRD_logs.png)
+![alt text](images/JonasPRD_terminal.png)
     </td>
     <td width="50%">
 
